@@ -6,21 +6,20 @@
       {
         "id": "1809111c2ba7e92b",
         "type": "tabs",
+        "dimension": 45.36082474226804,
         "children": [
           {
             "id": "d3c40030f735e131",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "09_Task01/2nd Draft/AlphaGo_Task1_Research_Draft_v2.pdf",
-                "page": 1,
-                "left": -16,
-                "top": 816,
-                "zoom": 0.927232412819996
+                "file": "01_unit_1_introduction_to_reinforcement_learning/01_understanding_reinforcement_learning.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "AlphaGo_Task1_Research_Draft_v2"
+              "icon": "lucide-file",
+              "title": "01_understanding_reinforcement_learning"
             }
           }
         ]
@@ -28,6 +27,7 @@
       {
         "id": "e6416a08e4207e34",
         "type": "tabs",
+        "dimension": 54.63917525773196,
         "children": [
           {
             "id": "9f8c2a207e247100",
@@ -35,11 +35,7 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "00_sources_local/001-2024-0328_DLMAIRIL01_Course_Book.pdf",
-                "page": 4,
-                "left": -16,
-                "top": 365,
-                "zoom": 0.9273015258494625
+                "file": "00_sources_local/001-2024-0328_DLMAIRIL01_Course_Book.pdf"
               },
               "icon": "lucide-file-text",
               "title": "001-2024-0328_DLMAIRIL01_Course_Book"
@@ -107,7 +103,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 232.54867553710938
   },
   "right": {
     "id": "845226fd09130290",
@@ -220,32 +216,41 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "obsidian-spaced-repetition:Review flashcards": false,
-      "pdf-plus:PDF++: Toggle auto-copy": false,
-      "pdf-plus:PDF++: Toggle auto-focus": false,
-      "pdf-plus:PDF++: Toggle auto-paste": false
+      "bases:Create new base": false
     }
   },
   "active": "d3c40030f735e131",
   "lastOpenFiles": [
-    "04_unit_4_q_learning/01_q_learning_and_time_difference_learning.md",
-    "09_Task01/2nd Draft/AlphaGo_Task1_Research_Draft_v2.pdf",
-    "09_Task01/1st Draft/AlphaGo_Task1_Draft_Assessment.md",
-    "09_Task01/2nd Draft/AlphaGo_Task1_Research_Draft_v2.docx",
-    "09_Task01/2nd Draft",
-    "09_Task01/Neuer Ordner",
-    "09_Task01/1st Draft/Task_WrittenAssignment_DLMAIRIL01.pdf",
-    "09_Task01/1st Draft/AlphaGo_Task1_Review_and_Submission_Guide.docx",
-    "09_Task01/1st Draft/AlphaGo_Task1_Research_Draft.pdf",
-    "09_Task01/1st Draft/AlphaGo_Task1_Research_Draft.docx",
-    "09_Task01/1st Draft",
-    "09_Task01/Neuer Ordner/AlphaGo_Task1_Research_Draft.pdf",
+    "09_Task01/7th Draft/~$phaGo_Task1_Draft7_Substantive_Revision.docx",
+    "09_Task01/Final Draft/AlphaGo_Task1_Final_Draft_Assessment.md",
+    "09_Task01/Final Draft/AlphaGo_Task1_Final_Draft.pdf",
+    "09_Task01/Final Draft/AlphaGo_Task1_Final_Draft.docx",
+    "09_Task01/Final Draft",
+    "09_Task01/7th Draft/AlphaGo_Task1_V7_Assessment.md",
+    "09_Task01/7th Draft/AlphaGo_Task1_Draft7_Substantive_Revision.docx",
+    "09_Task01/6th Draft/AlphaGo_Task1_V6_Assessment.md",
+    "09_Task01/6th Draft/AlphaGo_Task1_Draft6_Review.docx",
+    "09_Task01/5th Draft/AlphaGo_Task1_Version5_Download.docx",
+    "09_Task01/5th Draft/AlphaGo_Task1_V5_Assessment.md",
+    "09_Task01/5th Draft",
+    "09_Task01/7th Draft/~$phaGo_Task1_v7.docx",
+    "09_Task01/7th Draft/AlphaGo_Task1_v7.docx",
+    "09_Task01/7th Draft",
+    "01_unit_1_introduction_to_reinforcement_learning/01_understanding_reinforcement_learning.md",
     "01_unit_1_introduction_to_reinforcement_learning/00_unit_1_overview_and_learning_goals.md",
+    "Course Book/001-2024-0328_DLMAIRIL01_Course_Book.pdf.md",
+    "05_unit_5_reinforcement_learning_approaches/02_model_based_learning.md",
+    "02_unit_2_dynamic_programming_and_markov_decision_processes/01_introduction_to_sequential_decision_making.md",
+    "02_unit_2_dynamic_programming_and_markov_decision_processes/02_dynamic_programming.md",
+    "02_unit_2_dynamic_programming_and_markov_decision_processes/03_bellmans_equation.md",
+    "05_unit_5_reinforcement_learning_approaches/01_model_free_learning.md",
+    "04_unit_4_q_learning/00_unit_4_overview_and_learning_goals.md",
+    "01_unit_1_introduction_to_reinforcement_learning/02_components_of_reinforcement_learning_systems.md",
+    "02_unit_2_dynamic_programming_and_markov_decision_processes/00_unit_2_overview_and_learning_goals.md",
+    "04_unit_4_q_learning/01_q_learning_and_time_difference_learning.md",
     "00_COURSE_COVERAGE_MAP.md",
     "README.md",
     "START_HERE.md",
-    "01_unit_1_introduction_to_reinforcement_learning/01_understanding_reinforcement_learning.md",
     "Welcome.md"
   ]
 }
